@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Adoption Registration</title>
+</head>
+
+<body>
+
+    <h1>Animal Adoption Registration</h1>
+
+    <p>Please fill out this form if you want to adopt an animal</p>
+
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend><br>
+
+            <label for="lastname_input">First Name</label>
+            <input required type="text" name="last_name" id="lastname_input"><br><br>
+
+            <label for="age_input">Age:</label>
+            <input required type="number" min="0" name="age" id="age_input"><br><br>
+
+            <label for="email_input">Email@example.com</label>
+            <input required type="email" name="email" id="email_input"><br><br>
+
+        </fieldset>
+
+        <br>
+
+
+        <fieldset>
+            <legend>Animal Information</legend>
+            <br>
+
+            <p>Which Animal do you want to adopt?</p>
+
+            <input type="radio" id="dog_input" name="animal" value="Dog">
+            <label for="dog_input">Dog</label>
+            <br>
+
+            <input type="radio" id="cat_input" name="animal" value="Cat">
+            <label for="cat_input">Cat</label><br><br>
+
+        </fieldset>
+        <br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <br>
+
+    <a href="./index.html">Go to Home</a>
+
+</body>
+
+</html>
